@@ -1,8 +1,8 @@
 # Jonatan Barcelos
 
-Engenheiro DevOps/SRE Sênior e especialista em observabilidade • São Paulo, SP
+Engenheiro de Software & DevOps/SRE Especialista • São Paulo, SP
 
-Atuo em tecnologia há mais de 12 anos. Comecei no desenvolvimento de software e hoje sou responsável pela
+Atuo em tecnologia um pouco mais de 12 anos. Comecei no desenvolvimento de software e hoje sou responsável pela
 observabilidade de cerca de 90 aplicações críticas no Santander (F1rst Tecnologia). Pela Onedot, minha empresa de
 consultoria, projeto e desenvolvo sistemas e infraestrutura na AWS para clientes de diferentes segmentos.
 
